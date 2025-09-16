@@ -1,0 +1,12 @@
+diff --git a/node_modules/react-native-screens/android/build.gradle b/node_modules/react-native-screens/android/build.gradle
+index f2c079e..86620cf 100644
+--- a/node_modules/react-native-screens/android/build.gradle
++++ b/node_modules/react-native-screens/android/build.gradle
+@@ -17,6 +17,7 @@ def safeExtGet(prop, fallback) {
+ }
+ 
+ android {
++    namespace "com.swmansion.rnscreens"
+     compileSdkVersion safeExtGet('compileSdkVersion', 28)
+ 
+     defaultConfig {
